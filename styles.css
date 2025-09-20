@@ -1,0 +1,113 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 297mm;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+   
+}
+#resume{
+    height: 297mm;
+    width: 210mm;
+    background-color: #fff;
+    z-index: 1;
+    padding: 2.5vw;
+    display: flex;
+    flex-direction: column;
+}
+.upper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1vw;
+}
+
+.upper .part1 {
+    display: flex;
+}
+.upper .part1 .part1Image img {
+        height: 5.6vw;
+    }
+.upper .part1 .part1Text {
+    font-size: 1.2vw;
+    line-height: 1.5vw;
+    margin-left: 1vw;
+}
+.items {
+    display: flex;
+    justify-content: flex-end;  
+}
+
+.items i {
+    margin-right: 0.2vw;
+}
+
+.margin {
+    margin-top: 0.6vw;
+    margin-bottom: 0.6vw;
+}
+.info1 {
+    display: flex;
+    justify-content: space-between;
+}
+.info1 .items {
+    margin-left: 1.2vw;
+}
+.italic {
+    font-style: italic;
+}
+
+.skill {
+    margin-left: 2.5vw;
+    display: flex;
+}
+
+.bold {
+    font-weight: 900;
+}
+
+.achievements ul {
+    margin-left: 2.5vw;
+}
+
+.extraCo .items , .posOfRes .items {
+    margin-left: 1.3vw;
+}
+
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:10px 20px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:10px 20px;word-break:normal;}
+.tg .tg-0p91{border-color:inherit;font-family:"Times New Roman", Times, serif !important;text-align:center;vertical-align:top}
+.tg .tg-dgg6{border-color:inherit;font-family:"Times New Roman", Times, serif !important;font-weight:bold;text-align:center;
+  vertical-align:top}
+.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top;font-family:"Times New Roman"}
+
+@media(max-width: 700px){
+    .upper .part1 .part1Image img {
+        height: 10vw;
+    }
+    .upper .part1 .part1Text {
+        font-size: 2.6vw;
+        line-height: 2.8vw;
+    }
+    .upper .part2 {
+        font-size: 2.6vw;
+    }
+    .education, .tg td,  .tg th , .items , .info1, .info2, h3, .skill{
+        font-size: 2.6vw;
+    }
+}
