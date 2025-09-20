@@ -111,3 +111,12 @@ main{
         font-size: 2.6vw;
     }
 }
+
+@media(max-width: 400px){
+    .upper .part1 .part1Image img {
+        height: 8vw;
+    }
+    .education, .tg td,  .tg th , .items , .info1, .info2, h3, .skill, .part2, .upper .part1Text{
+        font-size: 1.8vw;
+    }
+}
